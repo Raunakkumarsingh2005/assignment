@@ -1,0 +1,63 @@
+# ============================================
+#   ROOT
+# ============================================
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+.classpath
+.project
+.settings/
+
+# ============================================
+#   BACKEND (Spring Boot / Maven)
+# ============================================
+
+# Maven build output — never commit compiled code
+backend/target/
+
+# Maven wrapper binary (optional — some teams commit this)
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# ⚠️  SECRETS — contains DB password + JWT secret
+backend/src/main/resources/application.yml
+
+# Keep the example file (safe to commit)
+!backend/src/main/resources/application-example.yml
+
+# Log files
+backend/*.log
+backend/logs/
+
+# ============================================
+#   FRONTEND (React / Vite / Node)
+# ============================================
+
+# Dependencies — reinstalled via `npm install`
+frontend/node_modules/
+
+# Production build output
+frontend/dist/
+frontend/build/
+
+# Environment variable files — may contain API keys, secrets
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.env.production
+
+# Vite cache
+frontend/.vite/
+
+# npm / yarn debug logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
